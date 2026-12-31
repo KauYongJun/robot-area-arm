@@ -1,0 +1,11 @@
+# Made by Keil when the project is opened or built
+Objects/
+Listings/
+RTE/
+DebugConfig/
+*.uvoptx
+*.uvguix.*
+EventRecorderStub.scvd
+desktop.ini
+Thumbs.db
+.DS_Store
